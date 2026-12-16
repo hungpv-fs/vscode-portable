@@ -1,4 +1,9 @@
 # Changelog
+## 1.151.0-122 (2026/12/16)
+
+* Visual Studio Code 1.151.0
+* Portapps 3.16.0
+
 ## 1.150.0-121 (2026/12/13)
 
 * Visual Studio Code 1.150.0
